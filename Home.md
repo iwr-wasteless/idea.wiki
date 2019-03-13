@@ -1,1 +1,1 @@
-Welcome to the idea wiki!
+Welcome to the iwr wiki!
